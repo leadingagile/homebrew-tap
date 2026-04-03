@@ -6,21 +6,21 @@ require_relative "lib/custom_download_strategy"
 class Zatomic < Formula
   desc "Zatomic CLI — prompt engineering from the command line"
   homepage "https://github.com/leadingagile/zatomic-cli"
-  version "0.0.5"
+  version "0.0.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.5/zatomic_0.0.5_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "61d4421641878654f6d0cfe5aca200ff5e957a2f9daba3ae97ccacaab2dc69f6"
+      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.8/zatomic_0.0.8_darwin_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "5b3ee65d17306ca8c312a108b6678951e1948e9267f0d460c9370a60b3740e93"
 
       define_method(:install) do
         bin.install "zatomic"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.5/zatomic_0.0.5_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "bae7847353934f1d9aac69a7618373d4c187dcf96c1b5b381c220f6a8bac826c"
+      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.8/zatomic_0.0.8_darwin_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "8eed90ad577dd0548372f3034c3dac4b37416383f5a486b06fd7f0634edae329"
 
       define_method(:install) do
         bin.install "zatomic"
@@ -30,15 +30,15 @@ class Zatomic < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.5/zatomic_0.0.5_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "70368fbfad49cb140537f4512dc06383d2feb53548500fe7556d0935c1959918"
+      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.8/zatomic_0.0.8_linux_amd64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "1f765ea7df21727897135c0cd00c547cee4ced2d0db65c5aea8408c7347a7764"
       define_method(:install) do
         bin.install "zatomic"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.5/zatomic_0.0.5_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
-      sha256 "e713cf916af6e8726adf87bbacca3730fc93f9082866c20c73587bebf7066014"
+      url "https://github.com/leadingagile/zatomic-cli/releases/download/v0.0.8/zatomic_0.0.8_linux_arm64.tar.gz", using: GitHubPrivateRepositoryReleaseDownloadStrategy
+      sha256 "f6cde38bdcf748eb3bde27d8a88802381f926dc85ef67b0c9aeea9fec43994dc"
       define_method(:install) do
         bin.install "zatomic"
       end
